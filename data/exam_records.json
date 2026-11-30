@@ -1,5 +1,23 @@
 [
   {
+    "username": "丰建辉",
+    "province": "销售部门+河南省公司",
+    "position": "自营代表（经理）",
+    "phone": "17516414949",
+    "score": 92,
+    "single_score": 56,
+    "multiple_score": 36,
+    "single_correct": 28,
+    "single_total": 30,
+    "multiple_correct": 9,
+    "multiple_total": 10,
+    "passed": true,
+    "duration_seconds": 334,
+    "start_time": "2026-11-30T23:00:28.025867+08:00",
+    "end_time": "2026-11-30T23:06:02.552424+08:00",
+    "submit_time": "2026-11-30T23:06:02.552624+08:00"
+  },
+  {
     "username": "孙审保",
     "province": "华南大区湖南",
     "position": "CSO推广人员",
